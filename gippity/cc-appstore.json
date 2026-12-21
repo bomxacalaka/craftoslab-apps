@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "gippity",
+  "name": "Gippity",
+  "icon": "icon.png",
+  "iconBackground": "#27203C",
+  "entry": "main.lua",
+  "version": "0.3.0",
+  "bridge": {
+    "protocol": 1,
+    "actions": {
+      "infer": "gippity.infer",
+      "status": "gippity.status"
+    }
+  }
+}
