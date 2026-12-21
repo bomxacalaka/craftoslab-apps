@@ -48,8 +48,9 @@ llama2.c notice. The tensor implementation was adapted from
 Allison checkpoint.
 
 The downloadable bundle (models + per-platform natives + SHA-256 manifest)
-is assembled with `mod/cc-app/gippity/publish-assets.sh` and published to
-the project's Firebase hosting. Prebuilt native libraries live in
-`mod/cc-app/gippity/natives-dist/` (one directory per `<platform>-<arch>`);
-see its README for rebuild instructions. The jar itself never contains them
-again — that is the point of the on-demand download.
+is assembled with `mod/cc-app/gippity/publish-assets.sh` into this repo's
+`gippity-assets/` folder (served by raw.githubusercontent.com, tag-pinned).
+Prebuilt native libraries live in `mod/cc-app/gippity/natives-dist/` (one
+directory per `<platform>-<arch>`); see its README for rebuild instructions.
+The jar itself never contains them again — that is the point of the
+on-demand download.
