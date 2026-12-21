@@ -1,0 +1,7 @@
+* text=auto
+*.so binary
+*.dylib binary
+*.dll binary
+*.bin binary
+*.safetensors binary
+*.model binary

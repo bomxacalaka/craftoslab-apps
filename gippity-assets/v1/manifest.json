@@ -1,0 +1,10 @@
+{"version":1,"files":{
+"models/chat/LICENSE.llama2.c":{"sha256":"e87b912002f04cdfa837eaf7f70548ab79b9cb62a285495edf575f3da875aec4","size":1063},
+"models/chat/model.bin":{"sha256":"d74009085a2ac862fa54e919e7df42481b96efddc18bf1ec45020f2fa09111dc","size":8060800},
+"models/chat/tokenizer.json":{"sha256":"ea4af7bee91d0fa6fd9a2f72b1cceccb392ee60e6a4a041a26483c4fb0fc5352","size":265841},
+"models/dit/config.json":{"sha256":"f7a46b40d2ddde579fab9232839638ea9f88738f676037e9e55c87b5e036c1c6","size":165},
+"models/dit/model.safetensors":{"sha256":"8fcb02e44290a086ed9471318049c5a06c2b09fb46007563e984e8c40b7f665d","size":5938064},
+"models/dit/tokenizer.model":{"sha256":"4fc72c65d50403b479d4ec4800e9da86b061d0b8902288f6cb5fa9f6f153accd","size":270891},
+"natives/linux-x86_64/libgippity.so":{"sha256":"1420494366133721ff74534819f5bde00a2417a70a25420d8b766f55a6190167","size":2532256},
+"natives/macos-aarch64/libgippity.dylib":{"sha256":"d305b6d14da90f5151e690eb334cd7bb3f164168d85d466ba1eebbe8c79cc306","size":2009360},
+"natives/macos-x86_64/libgippity.dylib":{"sha256":"fc4272d4aac443326e3dd0254acb4c8067575e556512afe2f3639a662a4352f4","size":2332400}}}

@@ -1,0 +1,10 @@
+{
+  "vocab_size": 2048,
+  "max_tokens": 32,
+  "text_width": 64,
+  "text_depth": 2,
+  "image_width": 128,
+  "image_depth": 4,
+  "image_size": 16,
+  "patch_size": 2
+}
