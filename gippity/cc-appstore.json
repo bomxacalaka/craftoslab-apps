@@ -9,8 +9,8 @@
   "bridge": {
     "protocol": 1,
     "actions": {
-      "infer": "gippity.infer",
-      "status": "gippity.status"
+      "infer": { "handler": "gippity.infer" },
+      "status": { "handler": "gippity.status" }
     }
   }
 }
